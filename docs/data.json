@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-27T23:24+00:00",
- "as_of": "2026-11-27",
+ "updated": "2026-11-30T23:32+00:00",
+ "as_of": "2026-11-30",
  "start_date": "2026-11-20",
- "days": 6,
+ "days": 7,
  "starting_cash": 10000,
  "agents": [
   {
@@ -11,14 +11,14 @@
    "color": "#C2410C",
    "kind": "llm",
    "blurb": "You are a trend follower. You buy what has been going up and cut what has been going down. You care about 20-120 day returns, moving averages and distance from 52-week highs. You ignore stories and valuations.",
-   "value": 10203.66,
-   "return_pct": 2.04,
-   "max_drawdown_pct": 0.0,
+   "value": 10089.24,
+   "return_pct": 0.89,
+   "max_drawdown_pct": -1.12,
    "sharpe": null,
-   "vs_benchmark_pct": -0.96,
-   "trades": 9,
-   "costs_paid": 12.7,
-   "turnover_x": 1.27,
+   "vs_benchmark_pct": -3.47,
+   "trades": 11,
+   "costs_paid": 15.56,
+   "turnover_x": 1.56,
    "cash_pct": 1.9,
    "positions": [
     [
@@ -38,30 +38,19 @@
      14.1
     ],
     [
-     "JNJ",
-     13.9
-    ],
-    [
      "BRK-B",
      13.9
     ],
     [
+     "WMT",
+     13.9
+    ],
+    [
      "TSCO.L",
-     13.6
+     13.5
     ]
    ],
-   "pending": {
-    "decided": "2026-11-27",
-    "targets": {
-     "KO": 0.14,
-     "BRK-B": 0.14,
-     "AAPL": 0.14,
-     "TSCO.L": 0.14,
-     "DGE.L": 0.14,
-     "REL.L": 0.14,
-     "WMT": 0.14
-    }
-   }
+   "pending": null
   },
   {
    "id": "news",
@@ -69,54 +58,64 @@
    "color": "#2563EB",
    "kind": "llm",
    "blurb": "You trade on the news flow. You read the latest headlines for each company and lean into names with clearly improving news and away from names with deteriorating news. You avoid reacting to noise or vague headlines.",
-   "value": 10214.72,
-   "return_pct": 2.15,
-   "max_drawdown_pct": 0.0,
+   "value": 9156.88,
+   "return_pct": -8.43,
+   "max_drawdown_pct": -10.36,
    "sharpe": null,
-   "vs_benchmark_pct": -0.85,
+   "vs_benchmark_pct": -12.79,
    "trades": 15,
    "costs_paid": 10.72,
    "turnover_x": 1.07,
-   "cash_pct": 3.8,
+   "cash_pct": 4.3,
    "positions": [
     [
      "AZN.L",
-     18.1
+     20.1
     ],
     [
      "GSK.L",
-     16.2
-    ],
-    [
-     "WMT",
-     10.2
+     18.1
     ],
     [
      "BP.L",
-     10.1
+     11.4
     ],
     [
-     "SHEL.L",
-     10.0
+     "WMT",
+     11.2
     ],
     [
      "BRK-B",
-     9.9
+     10.9
     ],
     [
      "JNJ",
-     7.9
+     8.7
     ],
     [
      "TSCO.L",
-     7.7
+     8.5
     ],
     [
      "XOM",
-     6.0
+     6.8
     ]
    ],
-   "pending": null
+   "pending": {
+    "decided": "2026-11-30",
+    "targets": {
+     "AZN.L": 0.19,
+     "GSK.L": 0.19,
+     "BP.L": 0.1,
+     "BRK-B": 0.1,
+     "WMT": 0.1,
+     "JNJ": 0.08,
+     "TSCO.L": 0.07,
+     "XOM": 0.06,
+     "DGE.L": 0.06,
+     "GOOGL": 0.05
+    }
+   }
   },
   {
    "id": "value",
@@ -124,42 +123,38 @@
    "color": "#15803D",
    "kind": "llm",
    "blurb": "You are a patient value investor. You prefer cheap, profitable, dividend-paying businesses (low P/E, low price-to-book, decent yield) and you rarely trade. You hold for months and only change your mind on big valuation shifts.",
-   "value": 10241.76,
-   "return_pct": 2.42,
-   "max_drawdown_pct": -10.32,
+   "value": 9055.7,
+   "return_pct": -9.44,
+   "max_drawdown_pct": -11.58,
    "sharpe": null,
-   "vs_benchmark_pct": -0.58,
-   "trades": 9,
-   "costs_paid": 9.41,
-   "turnover_x": 0.94,
-   "cash_pct": 5.6,
+   "vs_benchmark_pct": -13.8,
+   "trades": 17,
+   "costs_paid": 10.56,
+   "turnover_x": 1.06,
+   "cash_pct": 14.6,
    "positions": [
     [
      "BATS.L",
-     12.4
-    ],
-    [
-     "SHEL.L",
-     12.0
-    ],
-    [
-     "HSBA.L",
-     11.9
+     12.6
     ],
     [
      "RIO.L",
-     11.9
+     11.8
+    ],
+    [
+     "HSBA.L",
+     11.7
     ],
     [
      "GSK.L",
-     10.3
-    ],
-    [
-     "BARC.L",
-     10.1
+     10.4
     ],
     [
      "NG.L",
+     10.0
+    ],
+    [
+     "BARC.L",
      10.0
     ],
     [
@@ -168,21 +163,20 @@
     ],
     [
      "BP.L",
-     5.9
+     9.1
     ]
    ],
    "pending": {
-    "decided": "2026-11-27",
+    "decided": "2026-11-30",
     "targets": {
-     "SHEL.L": 0.1199,
-     "HSBA.L": 0.1189,
-     "NG.L": 0.1003,
-     "BATS.L": 0.1242,
-     "RIO.L": 0.1187,
-     "BARC.L": 0.1005,
+     "HSBA.L": 0.1173,
+     "NG.L": 0.1001,
+     "BATS.L": 0.1255,
+     "RIO.L": 0.1177,
+     "BARC.L": 0.1,
      "XOM": 0.0985,
-     "GSK.L": 0.1035,
-     "BP.L": 0.09
+     "GSK.L": 0.1044,
+     "BP.L": 0.12
     }
    }
   },
@@ -192,23 +186,27 @@
    "color": "#7C3AED",
    "kind": "llm",
    "blurb": "You are a contrarian. You buy quality names after sharp sell-offs and trim names that have run up too far too fast. You assume crowds overreact, but you avoid catching companies with genuinely broken stories.",
-   "value": 10159.52,
-   "return_pct": 1.6,
-   "max_drawdown_pct": -6.83,
+   "value": 9428.12,
+   "return_pct": -5.72,
+   "max_drawdown_pct": -7.2,
    "sharpe": null,
-   "vs_benchmark_pct": -1.4,
-   "trades": 33,
-   "costs_paid": 12.66,
-   "turnover_x": 1.27,
-   "cash_pct": 11.4,
+   "vs_benchmark_pct": -10.08,
+   "trades": 40,
+   "costs_paid": 13.17,
+   "turnover_x": 1.32,
+   "cash_pct": 16.0,
    "positions": [
     [
      "HSBA.L",
-     12.0
+     11.8
     ],
     [
      "MSFT",
-     10.9
+     11.6
+    ],
+    [
+     "GOOGL",
+     10.1
     ],
     [
      "VWRL.L",
@@ -219,50 +217,27 @@
      8.4
     ],
     [
-     "SHEL.L",
-     8.1
-    ],
-    [
-     "GOOGL",
-     7.9
-    ],
-    [
      "AMZN",
      7.6
     ],
     [
      "ULVR.L",
-     7.3
+     7.2
+    ],
+    [
+     "AZN.L",
+     7.0
     ],
     [
      "BP.L",
      7.0
     ],
     [
-     "AZN.L",
-     6.6
-    ],
-    [
      "RIO.L",
-     3.5
+     3.8
     ]
    ],
-   "pending": {
-    "decided": "2026-11-27",
-    "targets": {
-     "SHEL.L": 0.08,
-     "AZN.L": 0.07,
-     "HSBA.L": 0.12,
-     "AMZN": 0.076,
-     "BP.L": 0.07,
-     "RIO.L": 0.035,
-     "ULVR.L": 0.073,
-     "GSK.L": 0.084,
-     "MSFT": 0.115,
-     "VWRL.L": 0.094,
-     "GOOGL": 0.095
-    }
-   }
+   "pending": null
   },
   {
    "id": "monkey",
@@ -270,47 +245,43 @@
    "color": "#A16207",
    "kind": "random",
    "blurb": "Picks 8 random names with random weights, reshuffles monthly. The control.",
-   "value": 10231.57,
-   "return_pct": 2.32,
-   "max_drawdown_pct": -0.76,
+   "value": 9062.71,
+   "return_pct": -9.37,
+   "max_drawdown_pct": -11.42,
    "sharpe": null,
-   "vs_benchmark_pct": -0.68,
+   "vs_benchmark_pct": -13.73,
    "trades": 8,
    "costs_paid": 9.88,
    "turnover_x": 0.99,
-   "cash_pct": 1.1,
+   "cash_pct": 1.2,
    "positions": [
     [
      "AZN.L",
-     20.5
+     22.9
     ],
     [
      "BATS.L",
-     16.8
+     19.0
     ],
     [
      "AVGO",
-     14.8
-    ],
-    [
-     "SHEL.L",
-     12.1
+     17.4
     ],
     [
      "RIO.L",
-     12.1
+     13.9
     ],
     [
      "HSBA.L",
-     11.5
+     12.9
     ],
     [
      "VWRL.L",
-     7.8
+     8.9
     ],
     [
      "ULVR.L",
-     3.4
+     3.8
     ]
    ],
    "pending": null
@@ -321,8 +292,8 @@
    "color": "#57534E",
    "kind": "buy_and_hold",
    "blurb": "100% in a global index tracker, never trades again.",
-   "value": 10299.28,
-   "return_pct": 2.99,
+   "value": 10435.79,
+   "return_pct": 4.36,
    "max_drawdown_pct": -3.7,
    "sharpe": null,
    "vs_benchmark_pct": 0.0,
@@ -346,7 +317,8 @@
    "2026-11-24",
    "2026-11-25",
    "2026-11-26",
-   "2026-11-27"
+   "2026-11-27",
+   "2026-11-30"
   ],
   "series": {
    "momentum": [
@@ -355,7 +327,8 @@
     10167.92,
     10175.34,
     10191.86,
-    10203.66
+    10203.66,
+    10089.24
    ],
    "news": [
     10000.0,
@@ -363,7 +336,8 @@
     10128.86,
     10130.04,
     10197.2,
-    10214.72
+    10214.72,
+    9156.88
    ],
    "value": [
     10000.0,
@@ -371,7 +345,8 @@
     10030.44,
     9040.36,
     10129.78,
-    10241.76
+    10241.76,
+    9055.7
    ],
    "contrarian": [
     10000.0,
@@ -379,7 +354,8 @@
     9991.22,
     9357.99,
     10075.07,
-    10159.52
+    10159.52,
+    9428.12
    ],
    "monkey": [
     10000.0,
@@ -387,7 +363,8 @@
     9982.7,
     9988.32,
     10084.57,
-    10231.57
+    10231.57,
+    9062.71
    ],
    "benchmark": [
     10000.0,
@@ -395,11 +372,91 @@
     10095.67,
     9913.66,
     10191.31,
-    10299.28
+    10299.28,
+    10435.79
    ]
   }
  },
  "feed": [
+  {
+   "date": "2026-11-30",
+   "agent": "monkey",
+   "action": "hold",
+   "targets": null,
+   "reasoning": "Monkey is happy with its bananas.",
+   "note": "",
+   "usage": null,
+   "error": false
+  },
+  {
+   "date": "2026-11-30",
+   "agent": "contrarian",
+   "action": "hold",
+   "targets": null,
+   "reasoning": "Error, holding positions: Expecting ',' delimiter: line 1 column 217 (char 216)",
+   "note": "",
+   "usage": null,
+   "error": true
+  },
+  {
+   "date": "2026-11-30",
+   "agent": "value",
+   "action": "rebalance",
+   "targets": {
+    "HSBA.L": 0.1173,
+    "NG.L": 0.1001,
+    "BATS.L": 0.1255,
+    "RIO.L": 0.1177,
+    "BARC.L": 0.1,
+    "XOM": 0.0985,
+    "GSK.L": 0.1044,
+    "BP.L": 0.12
+   },
+   "reasoning": "BP trades at 7.7x forward earnings with a 4.6% yield, meeting my stated entry test. I'm adding it from spare cash, lifting it to 12%. Other holdings are unchanged; RIO and BARC stay on watch for a trend turn or dividend cut.",
+   "note": "Dividend cover and oil sensitivity for BP still unverified. Keep watching RIO and BARC for trend or dividend changes.",
+   "usage": {
+    "in": 3854,
+    "out": 858
+   },
+   "error": false
+  },
+  {
+   "date": "2026-11-30",
+   "agent": "news",
+   "action": "rebalance",
+   "targets": {
+    "AZN.L": 0.19,
+    "GSK.L": 0.19,
+    "BP.L": 0.1,
+    "BRK-B": 0.1,
+    "WMT": 0.1,
+    "JNJ": 0.08,
+    "TSCO.L": 0.07,
+    "XOM": 0.06,
+    "DGE.L": 0.06,
+    "GOOGL": 0.05
+   },
+   "reasoning": "Trimmed AZN and GSK slightly to fund new positions. Added DGE on Jefferies' positive US RTD view and GOOGL on a clear positive product headline. Kept the rest near current weights to limit churn. Ignored AI and sector noise.",
+   "note": "Watch AZN priority review and GSK Jideytro filing progress. Check whether GOOGL's jump holds. Exit DGE if the positive note fades.",
+   "usage": {
+    "in": 6666,
+    "out": 1212
+   },
+   "error": false
+  },
+  {
+   "date": "2026-11-30",
+   "agent": "momentum",
+   "action": "hold",
+   "targets": null,
+   "reasoning": "All seven holdings still pass the trend rules: each is above its SMA50 and SMA200 and within 10% of its 52-week high. AAPL, KO, BRK-B, WMT, DGE.L and REL.L are the strongest on 60 to 120 day returns. No exit is triggered, and rotating would only add turnover costs.",
+   "note": "Watch TSCO.L (-5.7% off high, weak 20d) and KO for SMA50 breaks. Consider replacing any holding that breaks SMA50 or falls 10% off its high, using ULVR.L, AZN.L or AMZN.",
+   "usage": {
+    "in": 2402,
+    "out": 551
+   },
+   "error": false
+  },
   {
    "date": "2026-11-27",
    "agent": "monkey",
@@ -937,6 +994,142 @@
  ],
  "fills": [
   {
+   "date": "2026-11-30",
+   "agent": "contrarian",
+   "ticker": "GOOGL",
+   "side": "BUY",
+   "gbp": 78.44,
+   "price": 213.5291
+  },
+  {
+   "date": "2026-11-30",
+   "agent": "contrarian",
+   "ticker": "ULVR.L",
+   "side": "SELL",
+   "gbp": 47.2,
+   "price": 50.02
+  },
+  {
+   "date": "2026-11-30",
+   "agent": "contrarian",
+   "ticker": "GSK.L",
+   "side": "SELL",
+   "gbp": 63.23,
+   "price": 19.37
+  },
+  {
+   "date": "2026-11-30",
+   "agent": "contrarian",
+   "ticker": "BP.L",
+   "side": "SELL",
+   "gbp": 63.25,
+   "price": 5.596
+  },
+  {
+   "date": "2026-11-30",
+   "agent": "contrarian",
+   "ticker": "HSBA.L",
+   "side": "SELL",
+   "gbp": 104.22,
+   "price": 12.806
+  },
+  {
+   "date": "2026-11-30",
+   "agent": "contrarian",
+   "ticker": "AMZN",
+   "side": "SELL",
+   "gbp": 70.29,
+   "price": 196.808
+  },
+  {
+   "date": "2026-11-30",
+   "agent": "contrarian",
+   "ticker": "VWRL.L",
+   "side": "SELL",
+   "gbp": 81.07,
+   "price": 135.29
+  },
+  {
+   "date": "2026-11-30",
+   "agent": "value",
+   "ticker": "BP.L",
+   "side": "BUY",
+   "gbp": 203.3,
+   "price": 5.596
+  },
+  {
+   "date": "2026-11-30",
+   "agent": "value",
+   "ticker": "HSBA.L",
+   "side": "SELL",
+   "gbp": 148.03,
+   "price": 12.806
+  },
+  {
+   "date": "2026-11-30",
+   "agent": "value",
+   "ticker": "XOM",
+   "side": "SELL",
+   "gbp": 130.53,
+   "price": 124.3079
+  },
+  {
+   "date": "2026-11-30",
+   "agent": "value",
+   "ticker": "GSK.L",
+   "side": "SELL",
+   "gbp": 116.13,
+   "price": 19.37
+  },
+  {
+   "date": "2026-11-30",
+   "agent": "value",
+   "ticker": "RIO.L",
+   "side": "SELL",
+   "gbp": 172.33,
+   "price": 59.6655
+  },
+  {
+   "date": "2026-11-30",
+   "agent": "value",
+   "ticker": "NG.L",
+   "side": "SELL",
+   "gbp": 117.89,
+   "price": 12.6
+  },
+  {
+   "date": "2026-11-30",
+   "agent": "value",
+   "ticker": "BARC.L",
+   "side": "SELL",
+   "gbp": 124.46,
+   "price": 4.1455
+  },
+  {
+   "date": "2026-11-30",
+   "agent": "value",
+   "ticker": "BATS.L",
+   "side": "SELL",
+   "gbp": 137.36,
+   "price": 45.79
+  },
+  {
+   "date": "2026-11-30",
+   "agent": "momentum",
+   "ticker": "WMT",
+   "side": "BUY",
+   "gbp": 1429.78,
+   "price": 101.9096
+  },
+  {
+   "date": "2026-11-30",
+   "agent": "momentum",
+   "ticker": "JNJ",
+   "side": "SELL",
+   "gbp": 1433.3,
+   "price": 211.9919
+  },
+  {
    "date": "2026-11-27",
    "agent": "contrarian",
    "ticker": "GOOGL",
@@ -1279,142 +1472,6 @@
    "side": "BUY",
    "gbp": 1000.0,
    "price": 129.53
-  },
-  {
-   "date": "2026-11-23",
-   "agent": "contrarian",
-   "ticker": "MSFT",
-   "side": "BUY",
-   "gbp": 1000.0,
-   "price": 388.3163
-  },
-  {
-   "date": "2026-11-23",
-   "agent": "contrarian",
-   "ticker": "GSK.L",
-   "side": "BUY",
-   "gbp": 800.0,
-   "price": 18.33
-  },
-  {
-   "date": "2026-11-23",
-   "agent": "contrarian",
-   "ticker": "BARC.L",
-   "side": "BUY",
-   "gbp": 600.0,
-   "price": 3.9945
-  },
-  {
-   "date": "2026-11-23",
-   "agent": "contrarian",
-   "ticker": "ULVR.L",
-   "side": "BUY",
-   "gbp": 700.0,
-   "price": 48.375
-  },
-  {
-   "date": "2026-11-23",
-   "agent": "contrarian",
-   "ticker": "RIO.L",
-   "side": "BUY",
-   "gbp": 700.0,
-   "price": 57.23
-  },
-  {
-   "date": "2026-11-23",
-   "agent": "contrarian",
-   "ticker": "BP.L",
-   "side": "BUY",
-   "gbp": 800.0,
-   "price": 5.49
-  },
-  {
-   "date": "2026-11-23",
-   "agent": "contrarian",
-   "ticker": "AMZN",
-   "side": "BUY",
-   "gbp": 800.0,
-   "price": 199.7079
-  },
-  {
-   "date": "2026-11-23",
-   "agent": "contrarian",
-   "ticker": "HSBA.L",
-   "side": "BUY",
-   "gbp": 800.0,
-   "price": 12.508
-  },
-  {
-   "date": "2026-11-23",
-   "agent": "contrarian",
-   "ticker": "AZN.L",
-   "side": "BUY",
-   "gbp": 1000.0,
-   "price": 133.38
-  },
-  {
-   "date": "2026-11-23",
-   "agent": "contrarian",
-   "ticker": "SHEL.L",
-   "side": "BUY",
-   "gbp": 800.0,
-   "price": 35.605
-  },
-  {
-   "date": "2026-11-23",
-   "agent": "value",
-   "ticker": "GSK.L",
-   "side": "BUY",
-   "gbp": 1000.0,
-   "price": 18.33
-  },
-  {
-   "date": "2026-11-23",
-   "agent": "value",
-   "ticker": "XOM",
-   "side": "BUY",
-   "gbp": 1000.0,
-   "price": 121.1937
-  },
-  {
-   "date": "2026-11-23",
-   "agent": "value",
-   "ticker": "BARC.L",
-   "side": "BUY",
-   "gbp": 1000.0,
-   "price": 3.9945
-  },
-  {
-   "date": "2026-11-23",
-   "agent": "value",
-   "ticker": "RIO.L",
-   "side": "BUY",
-   "gbp": 1200.0,
-   "price": 57.23
-  },
-  {
-   "date": "2026-11-23",
-   "agent": "value",
-   "ticker": "BATS.L",
-   "side": "BUY",
-   "gbp": 1200.0,
-   "price": 43.4
-  },
-  {
-   "date": "2026-11-23",
-   "agent": "value",
-   "ticker": "NG.L",
-   "side": "BUY",
-   "gbp": 1000.0,
-   "price": 12.24
-  },
-  {
-   "date": "2026-11-23",
-   "agent": "value",
-   "ticker": "HSBA.L",
-   "side": "BUY",
-   "gbp": 1200.0,
-   "price": 12.508
   }
  ]
 }
