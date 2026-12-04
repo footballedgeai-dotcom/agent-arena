@@ -126,3 +126,12 @@
 {"date": "2026-12-02", "agent": "monkey", "ticker": "MSFT", "side": "BUY", "gbp": 1221.04, "price": 365.6867}
 {"date": "2026-12-02", "agent": "monkey", "ticker": "AAPL", "side": "BUY", "gbp": 1328.22, "price": 270.456}
 {"date": "2026-12-02", "agent": "monkey", "ticker": "DGE.L", "side": "BUY", "gbp": 1832.61, "price": 19.325}
+{"date": "2026-12-03", "agent": "news", "ticker": "XOM", "side": "SELL", "gbp": 75.89, "price": 123.7356}
+{"date": "2026-12-03", "agent": "news", "ticker": "JNJ", "side": "SELL", "gbp": 100.04, "price": 204.9123}
+{"date": "2026-12-03", "agent": "news", "ticker": "GSK.L", "side": "SELL", "gbp": 431.28, "price": 19.48}
+{"date": "2026-12-03", "agent": "news", "ticker": "RR.L", "side": "BUY", "gbp": 410.28, "price": 13.818}
+{"date": "2026-12-03", "agent": "news", "ticker": "DGE.L", "side": "BUY", "gbp": 389.94, "price": 19.89}
+{"date": "2026-12-03", "agent": "contrarian", "ticker": "RIO.L", "side": "SELL", "gbp": 372.0, "price": 61.22}
+{"date": "2026-12-03", "agent": "contrarian", "ticker": "HSBA.L", "side": "BUY", "gbp": 95.32, "price": 12.984}
+{"date": "2026-12-03", "agent": "contrarian", "ticker": "MSFT", "side": "BUY", "gbp": 78.05, "price": 360.7553}
+{"date": "2026-12-03", "agent": "contrarian", "ticker": "GOOGL", "side": "BUY", "gbp": 101.18, "price": 222.6964}
