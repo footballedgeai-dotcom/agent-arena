@@ -218,3 +218,14 @@
 {"date": "2026-12-10", "agent": "contrarian", "ticker": "AZN.L", "side": "SELL", "gbp": 63.59, "price": 145.8}
 {"date": "2026-12-10", "agent": "contrarian", "ticker": "HSBA.L", "side": "SELL", "gbp": 208.85, "price": 12.47}
 {"date": "2026-12-10", "agent": "contrarian", "ticker": "JNJ", "side": "BUY", "gbp": 511.58, "price": 204.6857}
+{"date": "2026-12-11", "agent": "momentum", "ticker": "AAPL", "side": "SELL", "gbp": 1510.81, "price": 264.0756}
+{"date": "2026-12-11", "agent": "momentum", "ticker": "DGE.L", "side": "SELL", "gbp": 272.54, "price": 19.725}
+{"date": "2026-12-11", "agent": "momentum", "ticker": "SHEL.L", "side": "SELL", "gbp": 68.27, "price": 37.215}
+{"date": "2026-12-11", "agent": "momentum", "ticker": "REL.L", "side": "SELL", "gbp": 272.24, "price": 32.48}
+{"date": "2026-12-11", "agent": "momentum", "ticker": "AZN.L", "side": "SELL", "gbp": 64.2, "price": 141.9}
+{"date": "2026-12-11", "agent": "momentum", "ticker": "KO", "side": "BUY", "gbp": 215.22, "price": 73.4872}
+{"date": "2026-12-11", "agent": "momentum", "ticker": "TSCO.L", "side": "BUY", "gbp": 531.52, "price": 5.374}
+{"date": "2026-12-11", "agent": "momentum", "ticker": "WMT", "side": "BUY", "gbp": 1436.95, "price": 96.765}
+{"date": "2026-12-11", "agent": "news", "ticker": "GSK.L", "side": "BUY", "gbp": 169.77, "price": 19.435}
+{"date": "2026-12-11", "agent": "news", "ticker": "BP.L", "side": "BUY", "gbp": 305.9, "price": 5.6}
+{"date": "2026-12-11", "agent": "contrarian", "ticker": "JNJ", "side": "BUY", "gbp": 199.56, "price": 199.3978}
