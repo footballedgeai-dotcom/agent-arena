@@ -245,3 +245,14 @@
 {"date": "2026-12-14", "agent": "news", "ticker": "BATS.L", "side": "BUY", "gbp": 116.15, "price": 44.56}
 {"date": "2026-12-14", "agent": "news", "ticker": "WMT", "side": "BUY", "gbp": 103.02, "price": 96.9046}
 {"date": "2026-12-14", "agent": "contrarian", "ticker": "SHEL.L", "side": "SELL", "gbp": 71.64, "price": 36.02}
+{"date": "2026-12-15", "agent": "momentum", "ticker": "KO", "side": "SELL", "gbp": 420.68, "price": 72.7761}
+{"date": "2026-12-15", "agent": "momentum", "ticker": "META", "side": "SELL", "gbp": 1079.47, "price": 524.5795}
+{"date": "2026-12-15", "agent": "momentum", "ticker": "REL.L", "side": "BUY", "gbp": 202.94, "price": 32.56}
+{"date": "2026-12-15", "agent": "momentum", "ticker": "WMT", "side": "BUY", "gbp": 84.62, "price": 95.5707}
+{"date": "2026-12-15", "agent": "momentum", "ticker": "ULVR.L", "side": "BUY", "gbp": 1002.55, "price": 51.19}
+{"date": "2026-12-15", "agent": "momentum", "ticker": "DGE.L", "side": "BUY", "gbp": 177.36, "price": 19.895}
+{"date": "2026-12-15", "agent": "news", "ticker": "AZN.L", "side": "SELL", "gbp": 69.58, "price": 140.92}
+{"date": "2026-12-15", "agent": "news", "ticker": "SHEL.L", "side": "SELL", "gbp": 303.85, "price": 35.855}
+{"date": "2026-12-15", "agent": "news", "ticker": "RR.L", "side": "BUY", "gbp": 812.17, "price": 14.152}
+{"date": "2026-12-15", "agent": "news", "ticker": "DGE.L", "side": "BUY", "gbp": 394.32, "price": 19.895}
+{"date": "2026-12-15", "agent": "contrarian", "ticker": "JPM", "side": "BUY", "gbp": 300.31, "price": 226.9725}
