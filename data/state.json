@@ -1,6 +1,6 @@
 {
  "start_date": "2026-11-20",
- "last_run_date": "2026-12-15",
+ "last_run_date": "2026-12-16",
  "currencies": {
   "AZN.L": "GBp",
   "SHEL.L": "GBp",
@@ -52,9 +52,18 @@
     "trades": 43,
     "turnover": 38329.17673627687
    },
-   "pending": null,
+   "pending": {
+    "decided": "2026-12-16",
+    "targets": {
+     "REL.L": 0.2,
+     "DGE.L": 0.2,
+     "BRK-B": 0.15,
+     "WMT": 0.15,
+     "KO": 0.15,
+     "ULVR.L": 0.1
+    }
+   },
    "memory": [
-    "2026-12-02: Exit TSCO.L or KO on a close below SMA50 or 10% off high. Replacement candidates: ULVR.L, AZN.L, AMZN, JNJ. Watch WMT's 20d momentum.",
     "2026-12-03: Exit TSCO.L or KO on a close below SMA50 or 10% off high. Watch WMT 20d momentum (+0.7%) and AZN.L as the replacement.",
     "2026-12-04: Exit TSCO.L or KO on a close below SMA50 or 10% off high. Watch AZN.L as the next replacement candidate.",
     "2026-12-07: Watch TSCO.L and KO for SMA50 breaks or a 10% drawdown from highs. Check whether SHEL.L and AZN.L keep leading on 60-120 day momentum.",
@@ -63,47 +72,47 @@
     "2026-12-10: Watch WMT's momentum persistence and AZN.L's weak 120-day return. Keep the exit rules for TSCO.L and KO.",
     "2026-12-11: Watch META's high volatility after the 6.9% day. Exit TSCO.L or KO on a close below SMA50 or 10% off high. Check that WMT's 120-day momentum holds.",
     "2026-12-14: Exit TSCO.L or KO on a close below SMA50 or 10% off high. Watch whether REL.L and DGE.L keep leading. Re-check META if it regains SMA50.",
-    "2026-12-15: Exit TSCO.L or KO on a close below SMA50 or 10% off high. Watch REL.L and DGE.L leadership, and whether META regains momentum as its 60-day return turns positive."
+    "2026-12-15: Exit TSCO.L or KO on a close below SMA50 or 10% off high. Watch REL.L and DGE.L leadership, and whether META regains momentum as its 60-day return turns positive.",
+    "2026-12-16: Exit KO if it closes below SMA50 or 10% off its high. Watch whether REL.L and DGE.L keep leading. META's 60-day return is still negative, so no entry until it turns positive."
    ]
   },
   "news": {
    "portfolio": {
-    "cash": 84.80971066811821,
+    "cash": 71.24418312642734,
     "positions": {
      "AZN.L": 12.967469323256562,
-     "BRK-B": 1.1473133215001345,
-     "WMT": 9.458869100066671,
-     "GSK.L": 62.21143248371465,
+     "BRK-B": 0.9268881437547047,
+     "WMT": 7.493111512326832,
+     "GSK.L": 57.57926178053605,
      "TSCO.L": 74.35289264685326,
-     "DGE.L": 71.43967182839467,
-     "SHEL.L": 5.662857425845813,
+     "DGE.L": 81.96970342451553,
      "NG.L": 49.00335168975839,
-     "BATS.L": 27.42692080661073,
+     "BATS.L": 24.667596664955862,
      "ULVR.L": 18.118357251570085,
-     "RR.L": 57.38885246161018
+     "RR.L": 71.2841975319409,
+     "KO": 4.142376453491722
     },
-    "costs_paid": 30.39384143308377,
-    "trades": 85,
-    "turnover": 30393.841433083766
+    "costs_paid": 31.78156722134217,
+    "trades": 93,
+    "turnover": 31781.56722134216
    },
    "pending": {
-    "decided": "2026-12-15",
+    "decided": "2026-12-16",
     "targets": {
      "AZN.L": 0.18,
-     "DGE.L": 0.16,
-     "RR.L": 0.1,
-     "BATS.L": 0.11,
-     "GSK.L": 0.11,
+     "DGE.L": 0.17,
+     "BATS.L": 0.12,
+     "RR.L": 0.11,
      "ULVR.L": 0.09,
-     "WMT": 0.07,
-     "NG.L": 0.06,
+     "GSK.L": 0.1,
+     "NG.L": 0.07,
+     "WMT": 0.06,
      "BRK-B": 0.04,
-     "TSCO.L": 0.04,
-     "KO": 0.03
+     "TSCO.L": 0.03,
+     "KO": 0.02
     }
    },
    "memory": [
-    "2026-12-02: Watch AZN priority review and GSK Jideytro filing. Check whether the DGE sterling tailwind persists. Exit DGE if the positive note fades.",
     "2026-12-03: Watch AZN priority review and GSK Jideytro filing. Exit DGE if the sterling and ADR tailwind fades. Check RR sentiment and whether the tech selloff hits holdings.",
     "2026-12-04: Watch DGE for fading positive note and sterling reversal. Check GSK Jideytro filing and AZN priority review. Limit churn.",
     "2026-12-07: Check whether the DGE exit headline concerns DGE itself, and whether oil weakness persists for XOM, SHEL and BP. Watch AZN priority review and GSK filing.",
@@ -112,7 +121,8 @@
     "2026-12-10: Check whether GSK and AZN upgrades hold, BATS buyback execution, DGE India shipments, and oil sensitivity for SHEL, BP and XOM.",
     "2026-12-11: Check AZN priority review, GSK filing, DGE India shipments, BATS buyback execution, and whether oil weakness persists for SHEL.",
     "2026-12-14: Check DGE tariff and India shipments, RR contract follow-through, AZN priority review, GSK filing, and oil sensitivity for SHEL.",
-    "2026-12-15: Check DGE tariff and India shipments, RR contract follow-through, AZN Rhythm deal financing, GSK filings, and whether KO's Berkshire payment supports the new position."
+    "2026-12-15: Check DGE tariff and India shipments, RR contract follow-through, AZN Rhythm deal financing, GSK filings, and whether KO's Berkshire payment supports the new position.",
+    "2026-12-16: Check AZN Rhythm deal financing, DGE tariff and India follow-through, BATS takeover situation, and whether oil weakness hits SHEL and BP."
    ]
   },
   "value": {
@@ -134,7 +144,6 @@
    },
    "pending": null,
    "memory": [
-    "2026-12-02: Verify BP dividend cover and oil sensitivity before any add. Watch RIO and BARC for a trend turn or dividend cut. Deploy cash only on a clear gap.",
     "2026-12-03: BP cover data is missing from fundamentals, so check it before any add. Watch RIO and BARC for trend turn or dividend cut. Deploy cash only on a clear gap.",
     "2026-12-04: Verify BP dividend cover and oil sensitivity before any add. Watch RIO and BARC for dividend cuts. Check whether SHEL's trend holds.",
     "2026-12-07: Verify BP cover once data arrives. Watch RIO and BARC for dividend cuts. Check whether SHEL's uptrend holds.",
@@ -143,7 +152,8 @@
     "2026-12-10: Next review: confirm BP cover and payout trend before any add. Check RIO/BARC dividend safety and whether SHEL's uptrend holds. Deploy cash only on a clear discount.",
     "2026-12-11: Verify BP dividend cover and payout trend. Check RIO/BARC dividend safety. Deploy cash only on a clear discount in cheap, yielding names.",
     "2026-12-14: Verify BP's dividend cover against cash flow before any add. Recheck RIO/BARC dividend safety and whether SHEL's uptrend holds. Deploy cash only on a clear discount.",
-    "2026-12-15: Check BP cash-flow dividend cover and RIO/BARC payout safety. Deploy the 12.9% cash only into a clear discount in cheap, yielding names, such as a sharp drop in TSCO or ULVR."
+    "2026-12-15: Check BP cash-flow dividend cover and RIO/BARC payout safety. Deploy the 12.9% cash only into a clear discount in cheap, yielding names, such as a sharp drop in TSCO or ULVR.",
+    "2026-12-16: Get BP cash-flow cover data. Add only on a sharp TSCO/ULVR drop or a verified BP dividend-cover pass. Otherwise keep holding."
    ]
   },
   "contrarian": {
@@ -167,23 +177,22 @@
     "turnover": 17772.871950102315
    },
    "pending": {
-    "decided": "2026-12-15",
+    "decided": "2026-12-16",
     "targets": {
-     "SHEL.L": 0.0796,
-     "AZN.L": 0.0745,
-     "HSBA.L": 0.1082,
-     "AMZN": 0.0923,
-     "ULVR.L": 0.0828,
-     "GSK.L": 0.0892,
-     "MSFT": 0.12,
-     "VWRL.L": 0.1022,
      "GOOGL": 0.12,
-     "JNJ": 0.0708,
-     "JPM": 0.0304
+     "MSFT": 0.12,
+     "HSBA.L": 0.08,
+     "AZN.L": 0.08,
+     "JPM": 0.05,
+     "SHEL.L": 0.08,
+     "AMZN": 0.09,
+     "ULVR.L": 0.08,
+     "GSK.L": 0.08,
+     "JNJ": 0.07,
+     "VWRL.L": 0.1
     }
    },
    "memory": [
-    "2026-11-27: Exit RIO if copper falls back to new lows. Check whether GOOGL's drop is AI-sentiment or fundamental. Watch whether the AI sell-off stabilises.",
     "2026-12-02: Confirm GOOGL's AI-sentiment dip is not fundamental. Watch whether HSBA stabilises above its 50-day average. Trim any name that moves above 12% too quickly.",
     "2026-12-03: Check whether MSFT and GOOGL stabilise after the AI sell-off. Confirm HSBA holds above its 50-day. Trim any name that runs above 12% quickly.",
     "2026-12-04: Check whether MSFT and GOOGL hold recent lows. Confirm HSBA reclaims its 50-day. Trim any name above 12% quickly. Review AZN after its 24% 60-day run.",
@@ -192,7 +201,8 @@
     "2026-12-10: Check whether GOOGL and MSFT hold recent lows and whether HSBA reclaims its 50-day. Trim any name above 12% quickly. Watch whether the AI sell-off is fundamental.",
     "2026-12-11: Check whether MSFT and GOOGL hold recent lows and whether HSBA reclaims its 50-day. Judge whether the AI sell-off is fundamental or sentiment.",
     "2026-12-14: Check whether MSFT and GOOGL hold recent lows and whether HSBA reclaims its 50-day. Trim anything above 12% quickly.",
-    "2026-12-15: Confirm MSFT and GOOGL hold recent lows and the AI sell-off looks sentiment-driven. Trim above 12%. Reassess HSBA if it stays below its 200-day."
+    "2026-12-15: Confirm MSFT and GOOGL hold recent lows and the AI sell-off looks sentiment-driven. Trim above 12%. Reassess HSBA if it stays below its 200-day.",
+    "2026-12-16: Confirm GOOGL and MSFT hold recent lows. If HSBA stays below its 200-day, exit fully. Watch Nadella's AI-spending comments."
    ]
   },
   "monkey": {
@@ -426,6 +436,17 @@
     "contrarian": 9840.36,
     "monkey": 10320.96,
     "benchmark": 10104.15
+   }
+  },
+  {
+   "date": "2026-12-16",
+   "values": {
+    "momentum": 9884.99,
+    "news": 9952.71,
+    "value": 9861.94,
+    "contrarian": 9818.01,
+    "monkey": 10345.87,
+    "benchmark": 10097.98
    }
   }
  ]

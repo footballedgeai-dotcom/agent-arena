@@ -256,3 +256,11 @@
 {"date": "2026-12-15", "agent": "news", "ticker": "RR.L", "side": "BUY", "gbp": 812.17, "price": 14.152}
 {"date": "2026-12-15", "agent": "news", "ticker": "DGE.L", "side": "BUY", "gbp": 394.32, "price": 19.895}
 {"date": "2026-12-15", "agent": "contrarian", "ticker": "JPM", "side": "BUY", "gbp": 300.31, "price": 226.9725}
+{"date": "2026-12-16", "agent": "news", "ticker": "BATS.L", "side": "SELL", "gbp": 122.96, "price": 44.56}
+{"date": "2026-12-16", "agent": "news", "ticker": "SHEL.L", "side": "SELL", "gbp": 197.83, "price": 34.935}
+{"date": "2026-12-16", "agent": "news", "ticker": "WMT", "side": "SELL", "gbp": 183.5, "price": 93.3502}
+{"date": "2026-12-16", "agent": "news", "ticker": "BRK-B", "side": "SELL", "gbp": 95.05, "price": 431.233}
+{"date": "2026-12-16", "agent": "news", "ticker": "GSK.L", "side": "SELL", "gbp": 88.43, "price": 19.09}
+{"date": "2026-12-16", "agent": "news", "ticker": "KO", "side": "BUY", "gbp": 299.78, "price": 72.3687}
+{"date": "2026-12-16", "agent": "news", "ticker": "DGE.L", "side": "BUY", "gbp": 205.39, "price": 19.505}
+{"date": "2026-12-16", "agent": "news", "ticker": "RR.L", "side": "BUY", "gbp": 194.78, "price": 14.018}
