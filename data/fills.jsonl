@@ -279,3 +279,7 @@
 {"date": "2026-12-17", "agent": "contrarian", "ticker": "GSK.L", "side": "SELL", "gbp": 63.79, "price": 18.65}
 {"date": "2026-12-17", "agent": "contrarian", "ticker": "AZN.L", "side": "BUY", "gbp": 77.98, "price": 135.34}
 {"date": "2026-12-17", "agent": "contrarian", "ticker": "JPM", "side": "BUY", "gbp": 188.73, "price": 230.675}
+{"date": "2026-12-18", "agent": "contrarian", "ticker": "HSBA.L", "side": "SELL", "gbp": 792.59, "price": 11.782}
+{"date": "2026-12-18", "agent": "contrarian", "ticker": "GOOGL", "side": "SELL", "gbp": 207.66, "price": 218.7299}
+{"date": "2026-12-18", "agent": "contrarian", "ticker": "AZN.L", "side": "BUY", "gbp": 300.5, "price": 138.06}
+{"date": "2026-12-18", "agent": "contrarian", "ticker": "TSCO.L", "side": "BUY", "gbp": 905.48, "price": 5.33}
