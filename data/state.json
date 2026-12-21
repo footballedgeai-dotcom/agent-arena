@@ -1,6 +1,6 @@
 {
  "start_date": "2026-11-20",
- "last_run_date": "2026-12-18",
+ "last_run_date": "2026-12-21",
  "currencies": {
   "AZN.L": "GBp",
   "SHEL.L": "GBp",
@@ -38,30 +38,20 @@
  "agents": {
   "momentum": {
    "portfolio": {
-    "cash": 500.0478521263155,
+    "cash": 0.0,
     "positions": {
      "KO": 20.43602433548902,
-     "DGE.L": 100.78446087518338,
+     "DGE.L": 103.48424640214132,
      "REL.L": 61.58190568525102,
      "WMT": 15.735269800199239,
      "BRK-B": 3.3786630620139735,
-     "ULVR.L": 19.58494675827089
+     "AMZN": 6.789927937007107
     },
-    "costs_paid": 40.71244241659308,
-    "trades": 46,
-    "turnover": 40712.44241659308
+    "costs_paid": 43.16715928140859,
+    "trades": 49,
+    "turnover": 43167.159281408596
    },
-   "pending": {
-    "decided": "2026-12-18",
-    "targets": {
-     "REL.L": 0.2,
-     "DGE.L": 0.2,
-     "BRK-B": 0.15,
-     "KO": 0.15,
-     "WMT": 0.15,
-     "AMZN": 0.15
-    }
-   },
+   "pending": null,
    "memory": [
     "2026-12-07: Watch TSCO.L and KO for SMA50 breaks or a 10% drawdown from highs. Check whether SHEL.L and AZN.L keep leading on 60-120 day momentum.",
     "2026-12-08: Exit TSCO.L or KO on a close below SMA50 or 10% off high. Check whether AZN.L keeps leading on 60-day momentum and whether SHEL.L stays out.",
@@ -142,40 +132,25 @@
   },
   "contrarian": {
    "portfolio": {
-    "cash": 242.36110652104094,
+    "cash": 484.52991712060907,
     "positions": {
-     "SHEL.L": 22.312063280441723,
-     "AZN.L": 8.01602039726876,
-     "AMZN": 4.6502959026744985,
+     "SHEL.L": 20.866299817450184,
+     "AZN.L": 7.464193343279235,
+     "AMZN": 4.368686494952672,
      "ULVR.L": 16.01057072494766,
      "GSK.L": 42.37563816226925,
-     "MSFT": 3.459707058560949,
+     "MSFT": 3.1085654626445676,
      "VWRL.L": 7.673050408766492,
      "GOOGL": 4.599661088421463,
-     "JNJ": 3.5001872569156647,
+     "JNJ": 3.860484072002477,
      "JPM": 2.1412857792188102,
      "TSCO.L": 169.8827560024275
     },
-    "costs_paid": 20.57962488776657,
-    "trades": 73,
-    "turnover": 20579.624887766582
+    "costs_paid": 20.964750911828794,
+    "trades": 78,
+    "turnover": 20964.750911828804
    },
-   "pending": {
-    "decided": "2026-12-18",
-    "targets": {
-     "MSFT": 0.11,
-     "GOOGL": 0.1,
-     "AZN.L": 0.1,
-     "AMZN": 0.09,
-     "SHEL.L": 0.075,
-     "ULVR.L": 0.075,
-     "GSK.L": 0.075,
-     "VWRL.L": 0.1,
-     "JNJ": 0.075,
-     "JPM": 0.05,
-     "TSCO.L": 0.085
-    }
-   },
+   "pending": null,
    "memory": [
     "2026-12-04: Check whether MSFT and GOOGL hold recent lows. Confirm HSBA reclaims its 50-day. Trim any name above 12% quickly. Review AZN after its 24% 60-day run.",
     "2026-12-08: Watch whether HSBA reclaims its 50-day and whether MSFT and GOOGL hold recent lows. Trim any name above 12% quickly.",
@@ -453,6 +428,17 @@
     "contrarian": 10115.7,
     "monkey": 10613.67,
     "benchmark": 10506.75
+   }
+  },
+  {
+   "date": "2026-12-21",
+   "values": {
+    "momentum": 9915.08,
+    "news": 9977.2,
+    "value": 10130.73,
+    "contrarian": 10193.39,
+    "monkey": 10659.18,
+    "benchmark": 10551.48
    }
   }
  ]

@@ -283,3 +283,11 @@
 {"date": "2026-12-18", "agent": "contrarian", "ticker": "GOOGL", "side": "SELL", "gbp": 207.66, "price": 218.7299}
 {"date": "2026-12-18", "agent": "contrarian", "ticker": "AZN.L", "side": "BUY", "gbp": 300.5, "price": 138.06}
 {"date": "2026-12-18", "agent": "contrarian", "ticker": "TSCO.L", "side": "BUY", "gbp": 905.48, "price": 5.33}
+{"date": "2026-12-21", "agent": "momentum", "ticker": "ULVR.L", "side": "SELL", "gbp": 978.56, "price": 49.965}
+{"date": "2026-12-21", "agent": "momentum", "ticker": "DGE.L", "side": "BUY", "gbp": 51.59, "price": 19.11}
+{"date": "2026-12-21", "agent": "momentum", "ticker": "AMZN", "side": "BUY", "gbp": 1424.56, "price": 209.8052}
+{"date": "2026-12-21", "agent": "contrarian", "ticker": "SHEL.L", "side": "SELL", "gbp": 52.92, "price": 36.605}
+{"date": "2026-12-21", "agent": "contrarian", "ticker": "AZN.L", "side": "SELL", "gbp": 75.29, "price": 136.44}
+{"date": "2026-12-21", "agent": "contrarian", "ticker": "MSFT", "side": "SELL", "gbp": 126.54, "price": 360.3772}
+{"date": "2026-12-21", "agent": "contrarian", "ticker": "AMZN", "side": "SELL", "gbp": 59.08, "price": 209.8052}
+{"date": "2026-12-21", "agent": "contrarian", "ticker": "JNJ", "side": "BUY", "gbp": 71.29, "price": 197.8537}
