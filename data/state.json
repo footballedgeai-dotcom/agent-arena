@@ -1,6 +1,6 @@
 {
  "start_date": "2026-11-20",
- "last_run_date": "2026-12-23",
+ "last_run_date": "2026-12-24",
  "currencies": {
   "AZN.L": "GBp",
   "SHEL.L": "GBp",
@@ -450,6 +450,17 @@
     "contrarian": 10248.19,
     "monkey": 10706.88,
     "benchmark": 10510.6
+   }
+  },
+  {
+   "date": "2026-12-24",
+   "values": {
+    "momentum": 10104.06,
+    "news": 10147.74,
+    "value": 10301.94,
+    "contrarian": 10351.16,
+    "monkey": 10797.66,
+    "benchmark": 10593.13
    }
   }
  ]
