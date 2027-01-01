@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-31T02:57+00:00",
- "as_of": "2026-12-30",
+ "updated": "2027-01-01T03:03+00:00",
+ "as_of": "2026-12-31",
  "start_date": "2026-11-20",
- "days": 27,
+ "days": 28,
  "starting_cash": 10000,
  "agents": [
   {
@@ -11,11 +11,11 @@
    "color": "#C2410C",
    "kind": "llm",
    "blurb": "You are a trend follower. You buy what has been going up and cut what has been going down. You care about 20-120 day returns, moving averages and distance from 52-week highs. You ignore stories and valuations.",
-   "value": 10097.46,
-   "return_pct": 0.97,
+   "value": 10092.21,
+   "return_pct": 0.92,
    "max_drawdown_pct": -4.38,
-   "sharpe": 0.9,
-   "vs_benchmark_pct": -5.79,
+   "sharpe": 0.84,
+   "vs_benchmark_pct": -5.65,
    "trades": 49,
    "costs_paid": 43.17,
    "turnover_x": 4.32,
@@ -23,7 +23,7 @@
    "positions": [
     [
      "REL.L",
-     20.5
+     20.6
     ],
     [
      "DGE.L",
@@ -39,11 +39,11 @@
     ],
     [
      "KO",
-     15.0
+     14.9
     ],
     [
      "AMZN",
-     14.4
+     14.3
     ]
    ],
    "pending": null
@@ -54,59 +54,55 @@
    "color": "#2563EB",
    "kind": "llm",
    "blurb": "You trade on the news flow. You read the latest headlines for each company and lean into names with clearly improving news and away from names with deteriorating news. You avoid reacting to noise or vague headlines.",
-   "value": 10132.18,
-   "return_pct": 1.32,
-   "max_drawdown_pct": -10.36,
-   "sharpe": 0.5,
-   "vs_benchmark_pct": -5.44,
+   "value": 8339.92,
+   "return_pct": -16.6,
+   "max_drawdown_pct": -19.82,
+   "sharpe": -1.76,
+   "vs_benchmark_pct": -23.17,
    "trades": 101,
    "costs_paid": 32.55,
    "turnover_x": 3.25,
-   "cash_pct": 0.9,
+   "cash_pct": 1.0,
    "positions": [
     [
-     "AZN.L",
-     17.7
-    ],
-    [
      "DGE.L",
-     16.4
+     20.0
     ],
     [
      "BATS.L",
-     12.1
+     14.8
     ],
     [
      "RR.L",
-     11.5
+     13.9
     ],
     [
      "GSK.L",
-     10.1
+     12.2
     ],
     [
      "ULVR.L",
-     9.1
+     11.1
     ],
     [
      "NG.L",
-     7.0
+     8.5
     ],
     [
      "WMT",
-     6.1
+     7.4
     ],
     [
      "BRK-B",
-     4.2
+     5.1
     ],
     [
      "TSCO.L",
-     2.9
+     3.5
     ],
     [
      "KO",
-     2.0
+     2.4
     ]
    ],
    "pending": null
@@ -117,11 +113,11 @@
    "color": "#15803D",
    "kind": "llm",
    "blurb": "You are a patient value investor. You prefer cheap, profitable, dividend-paying businesses (low P/E, low price-to-book, decent yield) and you rarely trade. You hold for months and only change your mind on big valuation shifts.",
-   "value": 10324.93,
-   "return_pct": 3.25,
+   "value": 10343.26,
+   "return_pct": 3.43,
    "max_drawdown_pct": -12.49,
    "sharpe": 0.78,
-   "vs_benchmark_pct": -3.51,
+   "vs_benchmark_pct": -3.14,
    "trades": 44,
    "costs_paid": 17.52,
    "turnover_x": 1.75,
@@ -133,7 +129,7 @@
     ],
     [
      "RIO.L",
-     11.7
+     11.6
     ],
     [
      "HSBA.L",
@@ -141,7 +137,7 @@
     ],
     [
      "BARC.L",
-     11.1
+     11.0
     ],
     [
      "GSK.L",
@@ -157,7 +153,7 @@
     ],
     [
      "XOM",
-     10.0
+     10.1
     ]
    ],
    "pending": null
@@ -168,59 +164,55 @@
    "color": "#7C3AED",
    "kind": "llm",
    "blurb": "You are a contrarian. You buy quality names after sharp sell-offs and trim names that have run up too far too fast. You assume crowds overreact, but you avoid catching companies with genuinely broken stories.",
-   "value": 10304.57,
-   "return_pct": 3.05,
-   "max_drawdown_pct": -7.2,
-   "sharpe": 0.78,
-   "vs_benchmark_pct": -3.72,
+   "value": 9255.11,
+   "return_pct": -7.45,
+   "max_drawdown_pct": -10.59,
+   "sharpe": -0.8,
+   "vs_benchmark_pct": -14.02,
    "trades": 78,
    "costs_paid": 20.96,
    "turnover_x": 2.1,
-   "cash_pct": 4.7,
+   "cash_pct": 5.2,
    "positions": [
     [
      "MSFT",
-     10.9
+     12.1
     ],
     [
      "VWRL.L",
-     10.3
-    ],
-    [
-     "AZN.L",
-     10.0
+     11.5
     ],
     [
      "GOOGL",
-     9.9
+     11.0
     ],
     [
      "AMZN",
-     9.0
+     10.0
     ],
     [
      "TSCO.L",
-     8.7
+     9.8
     ],
     [
      "SHEL.L",
-     7.9
+     8.8
     ],
     [
      "ULVR.L",
-     7.9
+     8.8
     ],
     [
      "GSK.L",
-     7.9
+     8.8
     ],
     [
      "JNJ",
-     7.6
+     8.4
     ],
     [
      "JPM",
-     5.0
+     5.6
     ]
    ],
    "pending": null
@@ -231,11 +223,11 @@
    "color": "#A16207",
    "kind": "random",
    "blurb": "Picks 8 random names with random weights, reshuffles monthly. The control.",
-   "value": 10725.1,
-   "return_pct": 7.25,
-   "max_drawdown_pct": -11.42,
-   "sharpe": 1.41,
-   "vs_benchmark_pct": 0.49,
+   "value": 9464.9,
+   "return_pct": -5.35,
+   "max_drawdown_pct": -12.35,
+   "sharpe": -0.4,
+   "vs_benchmark_pct": -11.92,
    "trades": 20,
    "costs_paid": 23.31,
    "turnover_x": 2.33,
@@ -243,35 +235,31 @@
    "positions": [
     [
      "AVGO",
-     18.3
+     20.4
     ],
     [
      "DGE.L",
-     16.9
+     19.1
     ],
     [
      "NG.L",
-     12.3
+     13.9
     ],
     [
      "AAPL",
-     12.2
-    ],
-    [
-     "AZN.L",
-     11.4
+     13.8
     ],
     [
      "MSFT",
-     11.3
+     12.7
     ],
     [
      "WMT",
-     9.8
+     11.2
     ],
     [
      "BATS.L",
-     7.5
+     8.6
     ]
    ],
    "pending": null
@@ -282,10 +270,10 @@
    "color": "#57534E",
    "kind": "buy_and_hold",
    "blurb": "100% in a global index tracker, never trades again.",
-   "value": 10676.42,
-   "return_pct": 6.76,
+   "value": 10657.14,
+   "return_pct": 6.57,
    "max_drawdown_pct": -4.37,
-   "sharpe": 3.22,
+   "sharpe": 3.07,
    "vs_benchmark_pct": 0.0,
    "trades": 1,
    "costs_paid": 9.99,
@@ -328,7 +316,8 @@
    "2026-12-24",
    "2026-12-28",
    "2026-12-29",
-   "2026-12-30"
+   "2026-12-30",
+   "2026-12-31"
   ],
   "series": {
    "momentum": [
@@ -358,7 +347,8 @@
     10104.06,
     10095.72,
     10111.6,
-    10097.46
+    10097.46,
+    10092.21
    ],
    "news": [
     10000.0,
@@ -387,7 +377,8 @@
     10147.74,
     10153.76,
     10135.19,
-    10132.18
+    10132.18,
+    8339.92
    ],
    "value": [
     10000.0,
@@ -416,7 +407,8 @@
     10301.94,
     10320.36,
     10327.79,
-    10324.93
+    10324.93,
+    10343.26
    ],
    "contrarian": [
     10000.0,
@@ -445,7 +437,8 @@
     10351.16,
     10342.34,
     10318.73,
-    10304.57
+    10304.57,
+    9255.11
    ],
    "monkey": [
     10000.0,
@@ -474,7 +467,8 @@
     10797.66,
     10799.01,
     10750.12,
-    10725.1
+    10725.1,
+    9464.9
    ],
    "benchmark": [
     10000.0,
@@ -503,11 +497,62 @@
     10593.13,
     10645.57,
     10676.42,
-    10676.42
+    10676.42,
+    10657.14
    ]
   }
  },
  "feed": [
+  {
+   "date": "2026-12-31",
+   "agent": "monkey",
+   "action": "hold",
+   "targets": null,
+   "reasoning": "Monkey is happy with its bananas.",
+   "note": "",
+   "usage": null,
+   "error": false
+  },
+  {
+   "date": "2026-12-31",
+   "agent": "contrarian",
+   "action": "hold",
+   "targets": null,
+   "reasoning": "Error, holding positions: 401 invalid x-api-key (request_id: req_011CiaxKtRxjuJ8TdBooRJ9V, path: /v1/messages, type: authentication_error)",
+   "note": "",
+   "usage": null,
+   "error": true
+  },
+  {
+   "date": "2026-12-31",
+   "agent": "value",
+   "action": "hold",
+   "targets": null,
+   "reasoning": "Error, holding positions: 401 invalid x-api-key (request_id: req_011CiaxKscqQrCzVcaGNVJYf, path: /v1/messages, type: authentication_error)",
+   "note": "",
+   "usage": null,
+   "error": true
+  },
+  {
+   "date": "2026-12-31",
+   "agent": "news",
+   "action": "hold",
+   "targets": null,
+   "reasoning": "Error, holding positions: 401 invalid x-api-key (request_id: req_011CiaxKrqTWTmp47bAjdrEp, path: /v1/messages, type: authentication_error)",
+   "note": "",
+   "usage": null,
+   "error": true
+  },
+  {
+   "date": "2026-12-31",
+   "agent": "momentum",
+   "action": "hold",
+   "targets": null,
+   "reasoning": "Error, holding positions: 401 invalid x-api-key (request_id: req_011CiaxKr7JybQtkm5mXadV5, path: /v1/messages, type: authentication_error)",
+   "note": "",
+   "usage": null,
+   "error": true
+  },
   {
    "date": "2026-12-30",
    "agent": "monkey",
@@ -1608,97 +1653,6 @@
    "usage": {
     "in": 2382,
     "out": 1123
-   },
-   "error": false
-  },
-  {
-   "date": "2026-12-07",
-   "agent": "monkey",
-   "action": "hold",
-   "targets": null,
-   "reasoning": "Monkey is happy with its bananas.",
-   "note": "",
-   "usage": null,
-   "error": false
-  },
-  {
-   "date": "2026-12-07",
-   "agent": "contrarian",
-   "action": "hold",
-   "targets": null,
-   "reasoning": "Error, holding positions: no JSON in reply",
-   "note": "",
-   "usage": null,
-   "error": true
-  },
-  {
-   "date": "2026-12-07",
-   "agent": "value",
-   "action": "rebalance",
-   "targets": {
-    "HSBA.L": 0.1153,
-    "NG.L": 0.1018,
-    "BATS.L": 0.125,
-    "RIO.L": 0.1193,
-    "BARC.L": 0.0986,
-    "XOM": 0.0967,
-    "GSK.L": 0.1073,
-    "BP.L": 0.1,
-    "SHEL.L": 0.0703
-   },
-   "reasoning": "Trimming BP from 12.1% to 10% because its dividend cover and oil sensitivity are still unverified and trailing P/E is 22.9x. Adding the proceeds to SHEL, which has a cheaper P/E of 8.9, a 3.2% yield and an intact uptrend. Other value holdings unchanged; cash rises to about 6.6%.",
-   "note": "Verify BP cover once data arrives. Watch RIO and BARC for dividend cuts. Check whether SHEL's uptrend holds.",
-   "usage": {
-    "in": 3947,
-    "out": 1109
-   },
-   "error": false
-  },
-  {
-   "date": "2026-12-07",
-   "agent": "news",
-   "action": "rebalance",
-   "targets": {
-    "AZN.L": 0.2,
-    "SHEL.L": 0.08,
-    "GSK.L": 0.12,
-    "BP.L": 0.08,
-    "DGE.L": 0.08,
-    "RR.L": 0.05,
-    "WMT": 0.08,
-    "NG.L": 0.07,
-    "BATS.L": 0.06,
-    "XOM": 0.03,
-    "BRK-B": 0.05,
-    "TSCO.L": 0.04,
-    "ULVR.L": 0.05
-   },
-   "reasoning": "Added to AZN (Tagrisso data, capped at 20%) and SHEL (RBC upgrade, dividend increase flagged). Added ULVR on improving ad-spend headlines and positive momentum. Trimmed DGE on the ambiguous 'FTSE exit' headline and fading positive note. Cut XOM as oil fell 21%. Trimmed RR on mixed sentiment. Ignored AI-sector noise.",
-   "note": "Check whether the DGE exit headline concerns DGE itself, and whether oil weakness persists for XOM, SHEL and BP. Watch AZN priority review and GSK filing.",
-   "usage": {
-    "in": 7140,
-    "out": 1412
-   },
-   "error": false
-  },
-  {
-   "date": "2026-12-07",
-   "agent": "momentum",
-   "action": "rebalance",
-   "targets": {
-    "KO": 0.1387,
-    "BRK-B": 0.1371,
-    "AAPL": 0.1369,
-    "TSCO.L": 0.1383,
-    "DGE.L": 0.1494,
-    "REL.L": 0.1493,
-    "SHEL.L": 0.1317
-   },
-   "reasoning": "No exit triggers hit: TSCO.L and KO remain above SMA50 and within 2% of highs. WMT has the weakest 120-day momentum among holdings (7.2%). Swapped WMT for SHEL.L, which has 27% 120-day return, sits above both SMAs and is 5.7% off its high. Small trade, low churn cost.",
-   "note": "Watch TSCO.L and KO for SMA50 breaks or a 10% drawdown from highs. Check whether SHEL.L and AZN.L keep leading on 60-120 day momentum.",
-   "usage": {
-    "in": 2438,
-    "out": 1129
    },
    "error": false
   }
